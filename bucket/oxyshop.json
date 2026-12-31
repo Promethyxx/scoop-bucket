@@ -1,0 +1,26 @@
+{
+    "version": "3.4.0",
+    "description": "Stock, shopping and meal planner with cloud sync",
+    "homepage": "https://github.com/Promethyxx/Oxyshop",
+    "license": "GPL-3.0-or-later",
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Promethyxx/Oxyshop/releases/download/3.4.0/Oxyshop_Win_x64.exe#/Oxyshop.exe",
+            "hash": "6bf0a5ede0c16147292a8a57ca90a77ee982cc25292125f3e7de234050c7b3ed"
+        }
+    },
+    "shortcuts": [
+        [
+            "Oxyshop.exe",
+            "Oxyshop"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Promethyxx/Oxyshop/releases/download/$version/Oxyshop_Win_x64.exe#/Oxyshop.exe"
+            }
+        }
+    }
+}
