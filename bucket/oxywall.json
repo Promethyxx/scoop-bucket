@@ -1,12 +1,12 @@
 {
-    "version": "2.1.0",
+    "version": "2.2.1",
     "description": "Portable GUI wallpaper downloader",
     "homepage": "https://github.com/Promethyxx/Oxywall",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Promethyxx/Oxywall/releases/download/2.1.0/Oxywall_Win_x64.exe#/Oxywall.exe",
-            "hash": "f1202cd0f7e14c875abdd4553022c220ad58aa3f35e99c3edbac8aed32785dfc"
+            "url": "https://github.com/Promethyxx/Oxywall/releases/download/2.2.1/Oxywall_Win_x64.exe#/Oxywall.exe",
+            "hash": "98dcc6d8f36dd49807a34d86cb7e9f117d3b113b5b9aeff5f420682908578ff3"
         }
     },
     "shortcuts": [
