@@ -1,12 +1,12 @@
 {
-    "version": "1.32.0",
+    "version": "1.32.1",
     "description": "Media file toolkit: convert, rename and tag",
     "homepage": "https://github.com/Promethyxx/Oxytools",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Promethyxx/Oxytools/releases/download/1.32.0/Oxytools_Win_x64.exe#/Oxytools.exe",
-            "hash": "7eaa026b8c1e953d2889b9093fffb1602fe41860de594b8337bb3b98ce228236"
+            "url": "https://github.com/Promethyxx/Oxytools/releases/download/1.32.1/Oxytools_Win_x64.exe#/Oxytools.exe",
+            "hash": "5b4d69aebff1aa0b809aa5d118c367bd53fa419391b403be92a121b92e827f23"
         }
     },
     "shortcuts": [
