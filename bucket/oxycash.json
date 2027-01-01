@@ -1,12 +1,12 @@
 {
-    "version": "4.0.1",
+    "version": "4.0.4",
     "description": "Monthly budget with WebDAV sync",
     "homepage": "https://github.com/Promethyxx/Oxycash",
     "license": "GPL-3.0-or-later",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Promethyxx/Oxycash/releases/download/4.0.1/Oxycash_Win_x64.exe#/Oxycash.exe",
-            "hash": "f7760f5b811fe89d08bdbfc18fe32f184701f305cb996d89974586cc5e3fabeb"
+            "url": "https://github.com/Promethyxx/Oxycash/releases/download/4.0.4/Oxycash_Win_x64.exe#/Oxycash.exe",
+            "hash": "2c59b78e429d8f39b234a8e7ee852cc520a6b5bcc6110d9450836108dc186923"
         }
     },
     "shortcuts": [
